@@ -9,6 +9,31 @@ tab bar, grouped lists and a sticky blurred reader header.
 **This repo is a single self-contained `index.html`.** No build step, no dependencies,
 no server — the whole app (HTML, CSS, JS, all 97 poems) is inside that one file.
 
+## Put it online with Vercel
+
+**Live:** <https://sufi-poetry.vercel.app>
+
+This site is published on Vercel as a static site — no build command needed, because
+`index.html` is served directly from the repo root.
+
+> **One-time Git connection:** the Vercel project was created via API, so it is not
+> yet linked to this repo for automatic deploys. In the Vercel dashboard open the
+> `sufi-poetry` project → **Settings → Git → Connect Repository**, select
+> `MohammadRayAli/sufi-poetry`, and approve the GitHub prompt (this adds the repo
+> to the Vercel GitHub app). After that, pushes to `main` deploy to production
+> automatically and other branches get preview deployments.
+
+- **Framework Preset:** Other
+- **Build Command:** *(empty — leave default)*
+- **Output Directory:** *(empty / repo root)*
+- **Production Branch:** `main` — every push to `main` redeploys production
+  automatically; other branches get preview deployments.
+- **`vercel.json`** (in this repo) enables clean URLs (`/index.html` → `/`) and sets
+  basic security/cache headers.
+
+To deploy it yourself: import `MohammadRayAli/sufi-poetry` at
+[vercel.com/new](https://vercel.com/new), keep the defaults above, and click **Deploy**.
+
 ## Put it online with GitHub Pages
 
 1. Create a new repository on GitHub.
