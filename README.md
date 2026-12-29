@@ -11,8 +11,17 @@ no server — the whole app (HTML, CSS, JS, all 97 poems) is inside that one fil
 
 ## Put it online with Vercel
 
+**Live:** <https://sufi-poetry.vercel.app>
+
 This site is published on Vercel as a static site — no build command needed, because
 `index.html` is served directly from the repo root.
+
+> **One-time Git connection:** the Vercel project was created via API, so it is not
+> yet linked to this repo for automatic deploys. In the Vercel dashboard open the
+> `sufi-poetry` project → **Settings → Git → Connect Repository**, select
+> `MohammadRayAli/sufi-poetry`, and approve the GitHub prompt (this adds the repo
+> to the Vercel GitHub app). After that, pushes to `main` deploy to production
+> automatically and other branches get preview deployments.
 
 - **Framework Preset:** Other
 - **Build Command:** *(empty — leave default)*
